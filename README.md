@@ -1,6 +1,6 @@
 # Vegetarian Recipes App 🥗
 
-A responsive web application built with **React** that allows users to search exclusively for vegetarian recipes using the **Spoonacular Food API**.
+A responsive web application (https://spoonacular-recipes.netlify.app/) built with **React** that allows users to search exclusively for vegetarian recipes using the **Spoonacular Food API**.
 
 ## Features
 
