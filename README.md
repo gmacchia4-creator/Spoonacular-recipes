@@ -1,16 +1,37 @@
-# React + Vite
+# Vegetarian Recipes App 🥗
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A responsive web application built with **React** that allows users to search exclusively for vegetarian recipes using the **Spoonacular Food API**.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Vegetarian-Only Search:** Uses the Spoonacular `complexSearch` endpoint with the `diet=vegetarian` parameter to filter out non-vegetarian dishes.
+- **Recipe Grid:** Displays search results with each recipe's title and cover image.
+- **Recipe Details Page:** Clicking on any recipe opens a dedicated view showing preparation time, servings, full ingredients list, and step-by-step cooking instructions.
+- **Persistent Search State:** Keeps the search results in memory when navigating between the detail page and the home page.
+- **Responsive Design:** Adapts seamlessly to desktop, tablet, and mobile screens.
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React (Vite)** – Component-based UI architecture
+- **React Router (`react-router-dom`)** – Client-side routing and dynamic URL parameters (`/recipe/:id`)
+- **Axios** – HTTP requests to the Spoonacular API
+- **React Hooks (`useState`, `useEffect`, `useContext`)** – State and lifecycle management
+- **Context API** – Global state sharing across components
+- **CSS3 (Grid & Media Queries)** – Clean and responsive layout
 
-## Expanding the Oxlint configuration
+## Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```text
+src/
+├── components/
+│   ├── RecipeCard.jsx       # Single recipe preview card (image + title)
+│   └── SearchBar.jsx        # Search input and API request handler
+├── context/
+│   └── RecipeContext.jsx    # Global state for recipes, loading, and errors
+├── pages/
+│   ├── HomePage.jsx         # Main search view and results grid
+│   └── RecipeDetailPage.jsx # Detailed view for a selected recipe
+├── api.js                   # Spoonacular API base URL and API key configuration
+├── App.css                  # Application styling and responsive rules
+├── App.jsx                  # Route definitions and Context Provider wrapper
+└── main.jsx                 # Application entry point with BrowserRouter
