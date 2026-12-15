@@ -34,4 +34,5 @@ src/
 ├── api.js                   # Spoonacular API base URL and API key configuration
 ├── App.css                  # Application styling and responsive rules
 ├── App.jsx                  # Route definitions and Context Provider wrapper
+├── index.css                # Global base reset styles
 └── main.jsx                 # Application entry point with BrowserRouter
